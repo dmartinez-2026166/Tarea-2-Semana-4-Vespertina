@@ -1,0 +1,79 @@
+/* Color de fondo para el VBox principal */
+.vbox-container {
+    -fx-background-color: #f0f4f8;
+    -fx-padding: 15;
+    -fx-spacing: 10;
+}
+
+/* Color de fondo para el formulario GridPane */
+.grid-formulario {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-padding: 20;
+}
+
+/* Estilo para los botones */
+.button {
+    -fx-background-color: #2b78e4;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.button:hover {
+    -fx-background-color: #1a5ab5;
+}
+
+/* ==========================================
+   ESTILO PARA EL CONTENEDOR PRINCIPAL (VBox)
+   ========================================== */
+.vbox-container {
+    -fx-background-color: #f4f6f9; 
+    -fx-padding: 20;               
+    -fx-spacing: 15;
+}
+
+/* ==========================================
+   ESTILO PARA EL FORMULARIO (GridPane)
+   ========================================== */
+.grid-formulario {
+    -fx-background-color: #ffffff;
+    -fx-padding: 25;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+
+/* ==========================================
+   ESTILOS PARA LOS COMPONENTES INTERNOS
+   ========================================== */
+
+/* Etiquetas de texto (Labels) */
+.label {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 13px;
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+}
+
+/* Campos de texto (TextFields) */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 6 10;
+}
+.text-field:focused {
+    -fx-border-color: #2196F3;
+}
+
+/* Botón Guardar */
+.button {
+    -fx-background-color: #2196F3;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 8 15;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #1976D2;
+}
